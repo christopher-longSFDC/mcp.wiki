@@ -7,11 +7,10 @@ Using the " Banner with Call-To-Action" Global template as a base, this template
 **_Never store credentials in a template!  Making API calls that require authorization are not recommended._**<br>
 <img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/186c0512-9a98-45ef-8ed2-798d095da26e.png" width="600"/>
 
-### API Fetch 
-Using the "
-Einstein Product Recommendations", this template shows how to make an unauthorized API call to an external API. The template makes an API call to the free <a href="https://catfact.ninja/" target="_blank">Cat Facts</a> API to retrieve a random fact about cats.  Once retrieved, the result is loaded into the sub header of the template so it displays on screen.<br>
-**_Never store credentials in a template!  Making API calls that require authorization are not recommended._**<br>
-<img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/186c0512-9a98-45ef-8ed2-798d095da26e.png" width="600"/>
+### Prioritize Product by ID 
+Using the "Einstein Product Recommendations" Global template as a base, this template shows how to manipulate the set of recommended items created by a recipe; specifically how to move a specific item to the front of the recommendation set.<br>
+<img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/5e6166d6-c349-4642-8ab5-5540a8eae282.png" width="600"/>
+<img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/03e0e5a6-198b-4676-bef0-963fb20ec868.png" width="600"/>
 
 ### How Import a Template
 Convert the parent folder, containing the template files, into a ZIP file.<br>
