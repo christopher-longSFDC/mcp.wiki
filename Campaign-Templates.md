@@ -12,6 +12,9 @@ Using the " Banner with Call-To-Action" Global template as a base, this template
 
 ### Prioritize Product by ID 
 Using the "Einstein Product Recommendations" Global template as a base, this template shows how to manipulate the set of recommended items created by a recipe; specifically how to move a particular item id to the front of the recommendation set.<br>
+<br>
+[link to code >>](https://github.com/christopher-longSFDC/mcp/tree/main/templates/web/prioritize_by_prod_id)<br>
+<br>
 <img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/5e6166d6-c349-4642-8ab5-5540a8eae282.png" width="600"/>
 <img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/03e0e5a6-198b-4676-bef0-963fb20ec868.png" width="600"/>
 
