@@ -18,6 +18,13 @@ Using the "Einstein Product Recommendations" Global template as a base, this tem
 <img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/5e6166d6-c349-4642-8ab5-5540a8eae282.png" width="600"/>
 <img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/03e0e5a6-198b-4676-bef0-963fb20ec868.png" width="600"/>
 
+### Preview Promotions
+Using the "Einstein Decisions" Global template as a base, this template provides both business users and developers the ability to specify a promotion to preview on screen.<br>
+<br>
+[link to code >>]TBD<br>
+<br>
+<img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/cd1567df-ee45-4f01-a501-36fb62c78e3e.png" width="600"/>
+
 ### How Import a Template
 Convert the parent folder, containing the template files, into a ZIP file.<br>
 <img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/e47a7618-2ae5-4bd0-9bac-c5be2ec1e465.png" width="600"/>
