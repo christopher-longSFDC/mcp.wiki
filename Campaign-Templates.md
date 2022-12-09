@@ -10,6 +10,8 @@ Using the " Banner with Call-To-Action" Global template as a base, this template
 <br>
 <img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/186c0512-9a98-45ef-8ed2-798d095da26e.png" width="600"/>
 
+***
+
 ### Prioritize Product by ID 
 Using the "Einstein Product Recommendations" Global template as a base, this template shows how to manipulate the set of recommended items created by a recipe; specifically how to move a particular item id to the front of the recommendation set.<br>
 <br>
@@ -18,12 +20,16 @@ Using the "Einstein Product Recommendations" Global template as a base, this tem
 <img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/5e6166d6-c349-4642-8ab5-5540a8eae282.png" width="600"/>
 <img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/03e0e5a6-198b-4676-bef0-963fb20ec868.png" width="600"/>
 
+***
+
 ### Preview Promotions
 Using the "Einstein Decisions" Global template as a base, this template provides both business users and developers the ability to specify a promotion to preview on screen.<br>
 <br>
 [link to code >>](https://github.com/christopher-longSFDC/mcp/tree/main/templates/web/preview_promotion)<br>
 <br>
 <img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/cd1567df-ee45-4f01-a501-36fb62c78e3e.png" width="600"/>
+
+***
 
 ### How Import a Template
 Convert the parent folder, containing the template files, into a ZIP file.<br>
