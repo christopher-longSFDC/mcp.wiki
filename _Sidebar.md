@@ -2,4 +2,4 @@
 * [Campaign Templates](https://github.com/christopher-longSFDC/mcp/wiki/Campaign-Templates)
   * [API Fetch](https://github.com/christopher-longSFDC/mcp/wiki/Campaign-Templates#api-fetch)
   * [Prioritize Product by ID](https://github.com/christopher-longSFDC/mcp/wiki/Campaign-Templates#prioritize-product-by-id)
-  * [Preview Promotion](https://github.com/christopher-longSFDC/mcp/wiki/Campaign-Templates/_edit#preview-promotions)
+  * [Preview Promotion](https://github.com/christopher-longSFDC/mcp/wiki/Campaign-Templates/#preview-promotions)
