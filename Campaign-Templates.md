@@ -21,7 +21,7 @@ Using the "Einstein Product Recommendations" Global template as a base, this tem
 ### Preview Promotions
 Using the "Einstein Decisions" Global template as a base, this template provides both business users and developers the ability to specify a promotion to preview on screen.<br>
 <br>
-[link to code >>]TBD<br>
+[link to code >>](https://github.com/christopher-longSFDC/mcp/tree/main/templates/web/preview_promotion)<br>
 <br>
 <img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/cd1567df-ee45-4f01-a501-36fb62c78e3e.png" width="600"/>
 
