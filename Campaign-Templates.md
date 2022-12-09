@@ -31,7 +31,7 @@ Using the "Einstein Decisions" Global template as a base, this template provides
 
 ***
 
-### How Import a Template
+### How to Import a Template
 Convert the parent folder, containing the template files, into a ZIP file.<br>
 <img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/e47a7618-2ae5-4bd0-9bac-c5be2ec1e465.png" width="600"/>
 
