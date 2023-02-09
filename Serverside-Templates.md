@@ -19,8 +19,6 @@ For example, you can set the lookback duration to 30 and it will retrieve all of
 
 [link to code >>](https://github.com/christopher-longSFDC/mcp/tree/main/templates/serverside/Misc_User_Info_and_Lookback_Prod_Activity)<br>
 
-<img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/d397143a-223e-4063-9298-af2fb7c09c7e.png" width="288"/>
-<img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/e09b954d-b568-47b3-a4c7-e8deb94ca405.png" width="265"/>
-<img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/d68e37e1-5609-4ac5-a9ef-798bc3a271d8.png" width="484"/>
+<img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/d2e29c27-787c-4e9a-946f-cd038ec15fce.png" width="600"/>
 
 ***
