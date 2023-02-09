@@ -14,7 +14,7 @@ For example, you can set the lookback duration to 30 and it will retrieve all of
 * lookback duration
 * start date of lookback
 * end date of lookback
-* total Product views during lookback
+* total Item views during lookback (all item types)
 * Product activity during lookback
 
 [link to code >>](https://github.com/christopher-longSFDC/mcp/tree/main/templates/serverside/Misc_User_Info_and_Lookback_Prod_Activity)<br>
