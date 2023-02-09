@@ -17,9 +17,8 @@ For example, you can set the lookback duration to 30 and it will retrieve all of
 * total Product views during lookback
 * Product activity during lookback
 
-<br>
 [link to code >>](https://github.com/christopher-longSFDC/mcp/tree/main/templates/serverside/Misc_User_Info_and_Lookback_Prod_Activity)<br>
-<br>
+
 <img src="https://image.mail.salesforce.com/lib/fe9d1c727563047c75/m/1/186c0512-9a98-45ef-8ed2-798d095da26e.png" width="600"/>
 
 ***
