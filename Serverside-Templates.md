@@ -10,7 +10,7 @@ This template demonstrates how to retrieve various data points from the User obj
 * all time visit history 
 
 This template also demonstrates how to retrieve product interactions based on a lookback duration of time.<br>
-For example, you can set the lookback duration to 30 and it will retrieve all of the Product interactions with the last 30 days.<br>
+For example, you can set the lookback duration to 30 and it will retrieve all of the Product interactions within the last 30 days.<br>
 * lookback duration
 * start date of lookback
 * end date of lookback
