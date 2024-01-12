@@ -4,6 +4,13 @@
 ### Promises for Page Matches
 You can utilize javascript [Promises](https://www.w3schools.com/js/js_promise.asp) directly within pageType isMatch functions to verify that a that a condition has been met before attempting to capture any details from the web page. This example highlights waiting for a specific element to load on the web page before trying to confirm a page type match.
 <br>
-[link to code >>](https://github.com/christopher-longSFDC/mcp/blob/main/sitemap/isMatchPromise/sitemap_example_promise.js)<br>
+[link to code >>](sitemap/isMatchPromise/sitemap_example_promise.js)<br>
+<br>
+***
+
+### Cookie Domains & Allowed Domains
+For circumstances where you have the same Sitemap running on more than one website and those websites have completely different domains, you must set the _cookie domain_ accordingly. This example highlights how to set the cookie domain and also how to define and check allowed domains for an added level of assurance that the Sitemap can only be initialized on pre-defined websites.
+<br>
+[link to code >>](sitemap/cookieDomainsAllowedDomains/sitemap_example_cookie_allowed_domains.js)<br>
 <br>
 ***
