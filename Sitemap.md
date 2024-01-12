@@ -22,3 +22,10 @@ This example highlights how to set the locale in the Global object.
 [link to code >>](https://github.com/christopher-longSFDC/mcp/blob/main/sitemap/globalLocale/sitemap_example_global_locale.js)<br>
 <br>
 ***
+
+### Retrieve Querystring Parameter
+This example highlights how to retrieve the value of a querystring parameter and then set a user attribute to that same value.
+<br>
+[link to code >>](https://github.com/christopher-longSFDC/mcp/blob/main/sitemap/querystringParameter/sitemap_example_querystring_parameter.js)<br>
+<br>
+***
