@@ -46,7 +46,7 @@ This example highlights how to set custom attributes on the line item of a purch
 ***
 
 ### Element Position in Viewport
-This example highlights three things:
+This example highlights three things
 * How to track when a specific HTML element is within the [browser viewport](https://www.w3schools.com/css/css_rwd_viewport.asp)
 * Dispatch a custom event
 * Use SalesforceInteractions.listner to listen for the custom event
