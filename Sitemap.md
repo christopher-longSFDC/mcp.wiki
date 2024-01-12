@@ -37,3 +37,10 @@ This example highlights how to get the geolocation from the browser for use in t
 [link to code >>](https://github.com/christopher-longSFDC/mcp/blob/main/sitemap/browserGeoLocation/sitemap_example_browser_geolocation.js)<br>
 <br>
 ***
+
+### Custom Purchase Attributes
+This example highlights how to set custom attributes on the line item of a purchase. This information cannot be used in segmentation but it can be used in campaign templates. This has only been verified to work with the SalesforceInteractions namespace.
+<br>
+[link to code >>](https://github.com/christopher-longSFDC/mcp/blob/main/sitemap/customPurchaseAttributes/sitemap_example_custom_purchase_attributes.js)<br>
+<br>
+***
