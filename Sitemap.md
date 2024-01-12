@@ -51,5 +51,4 @@ This example highlights three things:
 * Dispatch a custom event
 * Use `SalesforceInteractions.listner` to listen for the custom event
 
-<br>
 [link to code >>](https://github.com/christopher-longSFDC/mcp/blob/main/sitemap/viewportPosition/sitemap_example_viewport_position.js)
