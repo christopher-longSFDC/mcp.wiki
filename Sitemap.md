@@ -29,3 +29,11 @@ This example highlights how to retrieve the value of a querystring parameter and
 [link to code >>](https://github.com/christopher-longSFDC/mcp/blob/main/sitemap/querystringParameter/sitemap_example_querystring_parameter.js)<br>
 <br>
 ***
+
+### Browser Geolocation
+While the beacon script for MC Personalization will capture the geolocation of a user, that location is not made available to the Sitemap.
+This example highlights how to get the geolocation from the browser for use in the Sitemap and then check the distance between it and a different location.
+<br>
+[link to code >>](https://github.com/christopher-longSFDC/mcp/blob/main/sitemap/browserGeoLocation/sitemap_example_browser_geolocation.js)<br>
+<br>
+***
