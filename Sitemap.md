@@ -15,3 +15,10 @@ For circumstances where you have the same Sitemap running on more than one websi
 [link to code >>](https://github.com/christopher-longSFDC/mcp/blob/main/sitemap/cookieDomainsAllowedDomains/sitemap_example_cookie_allowed_domains.js)<br>
 <br>
 ***
+
+### Global Locale
+This example highlights how to set the locale in the Global object.
+<br>
+[link to code >>](https://github.com/christopher-longSFDC/mcp/blob/main/sitemap/globalLocale/sitemap_example_global_locale.js)<br>
+<br>
+***
